@@ -29,6 +29,9 @@
 
 ## 🚘 السيارات
 
+* **تجميعه :** https://sharemods.com/md8j2b6tf8ea/NoLimits_Package_Traffic_KSA_v2.zip.html[span_1](start_span)[span_1](end_span)
+* **لومينا :** https://modsfire.com/4D6P9SIW4F6pQDF[span_2](start_span)[span_2](end_span)
+* **سبارك :** https://modsfire.com/LYdM9Vr66kymU66[span_3](start_span)[span_3](end_span)
 * **كروز :** https://modsfire.com/3iEpU1JFe4P1195
 * **ددسن :** https://modsfire.com/QI9z8EYzj248iyx
 * **كامري 11 :** https://www.mediafire.com/file/rer5y7trtmkbpgx/koko_camry_2008_2011_1785167280027.zip/file
