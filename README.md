@@ -24,6 +24,7 @@
 * **ماب مزيد :** https://modsfire.com/6QlGEVrR1L5Dm0H
 * **ماب حاتم :** https://modsfire.com/4v51qabgobqm3lA
 * **ماب توكسك :** https://modsfire.com/x0pFzyU8nlU5vk9
+* **ماب تشاليح القصيم :** https://modsfire.com/M2M3RfnPwnupaUc
 
 ---
 
@@ -91,6 +92,7 @@
 
 * **برنامج :** https://modsfire.com/W9P67WlB046700B
 * **مود جرافكس :** https://modsfire.com/Ky8Lo8HVVj568oj
+* **مودات الديوان :** https://aldiwanng.com/
 
 ---
 📌 **طريقة التركيب:** تأكد أن يكون ملف المود بصيغة `.zip` وانقله مباشرة إلى مجلد `mods` داخل ملفات اللعبة.
