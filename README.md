@@ -25,6 +25,7 @@
 * **ماب حاتم :** https://modsfire.com/4v51qabgobqm3lA
 * **ماب توكسك :** https://modsfire.com/x0pFzyU8nlU5vk9
 * **ماب تشاليح القصيم :** https://modsfire.com/M2M3RfnPwnupaUc
+* **ماب جده :** https://modsfire.com/5NjPNn9bcXAA95M
 
 ---
 
@@ -86,9 +87,12 @@
 * **موتر جدخ :** https://modsfire.com/JHIcJWl0Iln8de3
 * **كي فايف :** https://modsfire.com/7381g72X3uvoXdT
 * **روز رايز :** https://modsfire.com/lo3t7Y4bGltghjg
-* **ربع خويلد :** [ضع_الرابط_هنا][span_7](start_span)[span_7](end_span)
-* **مكسيما خويلد :** [ضع_الرابط_هنا][span_8](start_span)[span_8](end_span)
-* **سوناتا 14 نسخه خويلد :** [ضع_الرابط_هنا][span_9](start_span)[span_9](end_span)
+* **ربع خويلد :** [ضع_الرابط_هنا]
+* **مكسيما خويلد :** [ضع_الرابط_هنا]
+* **سوناتا 14 نسخه خويلد :** [ضع_الرابط_هنا]
+* **اكورد 17 :** https://modsfire.com/V2sQw4hZPikjES7
+* **تورس 21 :** https://modsfire.com/NRUKnwww4GN1o0A
+* **ربع 24 :** https://modsfire.com/4ytFGm1b19IjtOR
 
 ---
 
