@@ -95,6 +95,9 @@
 * **ربع 24 :** https://modsfire.com/4ytFGm1b19IjtOR
 * **ربع 2006 :** https://modsfire.com/cJPZ3iuQl3cXg7G
 * **اكسنت :** https://modsfire.com/V7iS4IeP89TDWL4
+* **ربع خويلد (17-23) :** https://cdn.discordapp.com/attachments/1578751868803223612/1578751874113474752/Land_Cruiser_j70_2023_Noxxxx.zip?ex=6b27cbc2&is=6b267a42&hm=1fd91af33447bca1ea5131f5a8e78eb85049248aaa3266a9ea092c692e263e6c&
+* **كادنزا خويلد :** https://cdn.discordapp.com/attachments/1578748676204003338/1578748678771056760/Cadnza_2017_Noxx.zip?ex=6b27c8c8&is=6b267748&hm=1b7809964656bfbd1d6a19eed5aea25b5405b0c8bae591f3099125cbea3020ee&
+* **كامري 26 :** https://cdn.discordapp.com/attachments/1578369021877813248/1578369026294292723/Camry_2025_NOXX.zip?ex=6b27b8b4&is=6b266734&hm=a108e25aa1dee60f23d70646c21ee5e5814f5db3b918361ab6ae717d636a9380&
 
 ---
 
@@ -103,6 +106,7 @@
 * **برنامج :** https://modsfire.com/W9P67WlB046700B
 * **مود جرافكس :** https://modsfire.com/Ky8Lo8HVVj568oj
 * **مودات الديوان :** https://aldiwanng.com/
+* **الأون لاين (BeamMP) :** https://www.beammp.com/en
 
 ---
 📌 **طريقة التركيب:** تأكد أن يكون ملف المود بصيغة `.zip` وانقله مباشرة إلى مجلد `mods` داخل ملفات اللعبة.
