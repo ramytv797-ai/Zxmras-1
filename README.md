@@ -93,6 +93,8 @@
 * **اكورد 17 :** https://modsfire.com/V2sQw4hZPikjES7
 * **تورس 21 :** https://modsfire.com/NRUKnwww4GN1o0A
 * **ربع 24 :** https://modsfire.com/4ytFGm1b19IjtOR
+* **ربع 2006 :** https://modsfire.com/cJPZ3iuQl3cXg7G
+* **اكسنت :** https://modsfire.com/V7iS4IeP89TDWL4
 
 ---
 
