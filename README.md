@@ -107,6 +107,7 @@
 * **مود جرافكس :** https://modsfire.com/Ky8Lo8HVVj568oj
 * **مودات الديوان :** https://aldiwanng.com/
 * **الأون لاين (BeamMP) :** https://www.beammp.com/en
+* **مود تعريب اللعبة :** https://cdn.discordapp.com/attachments/1579762085942796408/1579762086077272165/Beamng.drive_Arabic.zip?ex=6b282cd7&is=6b26db57&hm=1743d75e3e1a3dee5307cc75c156759c146a3d9938ddb7aca82ae3f2e1004384&
 
 ---
 📌 **طريقة التركيب:** تأكد أن يكون ملف المود بصيغة `.zip` وانقله مباشرة إلى مجلد `mods` داخل ملفات اللعبة.
