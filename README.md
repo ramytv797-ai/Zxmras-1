@@ -6,6 +6,7 @@
 
 ## 🗺️ المابات (الخرائط)
 
+* **ماب النظيم :** https://drive.google.com/file/d/1WLQ3Y73t10Bq6pzAgRorzb9yhuZTqWw5/view?usp=drivesdk
 * **ماب شارع النجاح :** https://aldiwanng.com/mod.html?id=3c370d4f-bfed-4c5b-b37d-ef253e77e99c
 * **ماب عقبة الباحه :** https://aldiwanng.com/mod.html?id=4755514d-0d28-46fd-abdf-cd5ff4bfe902
 * **ماب الجسر :** https://modsfire.com/3w21Uowmtcxz2HH
@@ -31,6 +32,7 @@
 
 ## 🚘 السيارات
 
+* **كادنزا :** https://drive.google.com/file/d/1hMK9Lgk99j4-REPGwRHG2t_fCezZu34I/view?usp=drivesdk
 * **كورلا 2006 :** https://modsfire.com/LBcaELv61lj8Q52
 * **ربع 2000-2023 :** https://modsfire.com/GSMswZ04A51woxW
 * **اكورد 17 :** https://modsfire.com/d6asH97XY3vN4dO
