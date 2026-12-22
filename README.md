@@ -32,6 +32,7 @@
 
 ## 🚘 السيارات
 
+* **ازيرا :** https://modsfire.com/38w4D6mjzmD31l1
 * **كادنزا :** https://drive.google.com/file/d/1hMK9Lgk99j4-REPGwRHG2t_fCezZu34I/view?usp=drivesdk
 * **كورلا 2006 :** https://modsfire.com/LBcaELv61lj8Q52
 * **ربع 2000-2023 :** https://modsfire.com/GSMswZ04A51woxW
@@ -102,6 +103,12 @@
 
 ## 🛠️ البرامج والإضافات
 
+* **مود عداد قراند ترزمو :** https://www.modland.net/beamng.drive-mods/other/custom-gt7-style-split-hud.html
+* **مود عداد فورزا 5 :** https://modsfire.com/a119Ni26m34xPgy
+* **مود عداد فورزا :** https://cdn.discordapp.com/attachments/1574226669302976762/1574226669537853480/forza_horizon_6_speedometer_v1.1_modland.zip?ex=6b2a7315&is=6b292195&hm=307406a87996b33a409857fb726b1c09b54e9d898f0d7a3b4762749da8768cc0&
+* **مود تصير شرطي :** https://cdn.discordapp.com/attachments/1574576455084539924/1574576455713554462/1d70r50.zip?ex=6b2a6759&is=6b2915d9&hm=1518f2678b165e40440482b89087fbac62a2a94f9d4b680364d39bf7fb50d544&
+* **مود اجواء :** https://www.beamng.com/resources/mks-dynamic-weather.33820/
+* **مود تحسين الرسومات :** https://modsfire.com/Nkb68dC3a672XVK
 * **برنامج :** https://modsfire.com/W9P67WlB046700B
 * **مود جرافكس :** https://modsfire.com/Ky8Lo8HVVj568oj
 * **مودات الديوان :** https://aldiwanng.com/
