@@ -6,6 +6,8 @@
 
 ## 🗺️ المابات (الخرائط)
 
+* **ماب هجوله :** https://cdn.discordapp.com/attachments/1459146326410530941/1459146332336947328/m7_town3.zip?ex=6b2e52eb&is=6b2d016b&hm=ab45143a90c6434042cba683f8073fb417bd74565713755462e9d7aec4c9c0f4&
+* **ماب المخرج :** https://modsfire.com/13o2xn2uiB46qf6
 * **ماب النظيم :** https://drive.google.com/file/d/1WLQ3Y73t10Bq6pzAgRorzb9yhuZTqWw5/view?usp=drivesdk
 * **ماب شارع النجاح :** https://aldiwanng.com/mod.html?id=3c370d4f-bfed-4c5b-b37d-ef253e77e99c
 * **ماب عقبة الباحه :** https://aldiwanng.com/mod.html?id=4755514d-0d28-46fd-abdf-cd5ff4bfe902
@@ -103,6 +105,10 @@
 
 ## 🛠️ البرامج والإضافات
 
+* **مود dlss5 :** https://modsfire.com/KAC5X1SouXgKeUL
+* **مود المطر :** https://modsfire.com/wdP47rzMHWUFjbS
+* **إعدادات إضافية (CK Dynamic Skybox) :** https://www.beamng.com/resources/ck-dynamic-skybox-additional-presets-pack.33031/
+* **مود الغيوم (CK Dynamic Skybox) :** https://www.beamng.com/resources/ck-dynamic-skybox.33030/
 * **مود عداد قراند ترزمو :** https://www.modland.net/beamng.drive-mods/other/custom-gt7-style-split-hud.html
 * **مود عداد فورزا 5 :** https://modsfire.com/a119Ni26m34xPgy
 * **مود عداد فورزا :** https://cdn.discordapp.com/attachments/1574226669302976762/1574226669537853480/forza_horizon_6_speedometer_v1.1_modland.zip?ex=6b2a7315&is=6b292195&hm=307406a87996b33a409857fb726b1c09b54e9d898f0d7a3b4762749da8768cc0&
